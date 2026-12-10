@@ -2,6 +2,7 @@
 
 # TACOS: Terrain-Aware COntact Supervision for Visual Footstep Planning
 
+[![arXiv](https://img.shields.io/badge/arXiv-2610.37806-b31b1b.svg)](https://arxiv.org/abs/2610.37806)
 [![Video](https://img.shields.io/badge/Video-YouTube-red.svg)](https://youtu.be/ceRkA--mPtM)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -95,11 +96,11 @@ robot-specific part.
 If you use TACOS, please cite:
 
 ```bibtex
-@inproceedings{tacos2026,
-  title     = {{TACOS}: Terrain-Aware COntact Supervision for Visual Footstep Planning},
-  author    = {TODO},
-  booktitle = {TODO},
-  year      = {2026}
+@article{fortin2026tacos,
+  title={{TACOS: Terrain-Aware COntact Supervision for Visual Footstep Planning}},
+  author={Fortin, Jean-Michel and Larriv{\'e}e-Hardy, William and Jeanson, Gabriel and Gamache, Olivier and De Martini, Daniele and Pomerleau, Fran{\c{c}}ois and Gigu{\`e}re, Philippe},
+  journal={arXiv preprint arXiv:2610.37806},
+  year={2026}
 }
 ```
 
